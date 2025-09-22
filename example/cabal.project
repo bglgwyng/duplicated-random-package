@@ -1,0 +1,3 @@
+packages: .
+
+constraints: operational -buildExamples
